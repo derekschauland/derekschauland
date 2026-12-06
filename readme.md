@@ -1,4 +1,4 @@
-Hi! I'm Derek.  A cloud and general technology nerd with a passion for Cloud Platform Technologies. My career has been quite the journey - from IT Management, to IT Generalist, to Consulting.
+Hi! I'm Derek.  A cloud and general technology nerd with a passion for Cloud Platform Technologies. My career has been quite the journey - from IT Management, to IT Generalist, to Consulting and corporate IT.
 
 **Cloud Platforms I've used:**
 
